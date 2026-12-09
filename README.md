@@ -16,7 +16,7 @@
 
 `1.86.3` · Android 8.0+ · arm64-v8a / armeabi-v7a · APK 31.9 MB · 装后约 90–100 MB
 
-**[下载](https://github.com/hhoneypot0-ui/vane/releases)** · [更新记录](CHANGELOG.md) · [架构](docs/ARCHITECTURE.md) · [扩展点](docs/EXTENDING.md)
+**[下载](https://github.com/bierlan/vane/releases)** · [更新记录](CHANGELOG.md) · [架构](docs/ARCHITECTURE.md) · [扩展点](docs/EXTENDING.md)
 
 ---
 
